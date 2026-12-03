@@ -22,7 +22,9 @@ jobs:
         run: yarn install
 
       - name: Generar cliente Prisma
-        run: npx prisma generate
+        env:
+          HOME: ${{ github.workspace }}
+        run: yarn prisma generate
 
       - name: Instalar Vercel CLI
         run: npm install --global vercel@latest
