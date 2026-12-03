@@ -23,7 +23,9 @@ jobs:
 
       - name: Generar cliente Prisma
         env:
-          HOME: ${{ github.workspace }}
+          HOME: /tmp
+          XDG_CACHE_HOME: /tmp/.cache
+          npm_config_cache: /tmp/.npm
         run: yarn prisma generate
 
       - name: Instalar Vercel CLI
