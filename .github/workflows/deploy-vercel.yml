@@ -21,15 +21,6 @@ jobs:
       - name: Instalar dependencias con Yarn
         run: yarn install
 
-      - name: Generar cliente Prisma
-        env:
-          HOME: ${{ github.workspace }}/.home
-          PRISMA_HIDE_UPDATE_MESSAGE: "true"
-          PRISMA_TELEMETRY_INFORMATION_DISABLED: "1"
-        run: |
-          mkdir -p "${{ github.workspace }}/.home"
-          ./node_modules/.bin/prisma generate
-
       - name: Instalar Vercel CLI
         run: npm install --global vercel@latest
 
