@@ -1,0 +1,9 @@
+﻿Mesa: A09 (CarSystem 360)
+Integrantes:
+- Fredy Antonio Yepes Salazar (Analitica de datos)
+- Cristian David Quintero Parra (IA Analitica)
+- Laia Marin Amezquita (Marketing digital)
+- Francy Lorena Rivera (Desarrollo web)
+URL MVP: https://carsystem-mesa-a09.vercel.app
+URL API: https://carsystem-mesa-a09.vercel.app/api
+Repositorio: https://github.com/francyrivera43-sudo/carsystem-mesa-a09
